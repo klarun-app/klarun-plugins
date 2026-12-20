@@ -25,6 +25,7 @@ access it needs and that a Klarun admin grants it.
 |---|---|
 | Which reports exist, who owns them | `search_reports` |
 | Tables, models, pipelines and other data assets | `search_assets`, then `get_lineage` with an asset id (depth 1 to 3) |
+| AI agents, models, endpoints and what they read | `list_ai_assets` (filter by kind, platform or needsAttention), then `get_lineage` on a `catalogAssetId` |
 | Business domains | `list_business_domains` |
 | The data team | `list_team_members` |
 | Objectives and key results | `list_okrs` |
